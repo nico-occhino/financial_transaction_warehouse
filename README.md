@@ -5,12 +5,12 @@
 ![Docker](https://img.shields.io/badge/Docker-Enabled-blueviolet)
 ![Status](https://img.shields.io/badge/Status-Prototype-green)
 
-## 📌 Overview
+##  Overview
 This project is an end-to-end **Data Engineering** solution designed to transform raw financial transaction logs into a structured **Data Warehouse** for analytical querying.
 
 The system implements a **Star Schema** architecture to optimize performance for OLAP workloads and serves insights via an interactive **Streamlit** dashboard. It demonstrates a complete data lifecycle: from raw CSV extraction to multidimensional modeling and visualization.
 
-## 🏗️ Architecture
+##  Architecture
 
 The pipeline follows a strict **ETL (Extract, Transform, Load)** workflow:
 
@@ -21,18 +21,18 @@ The pipeline follows a strict **ETL (Extract, Transform, Load)** workflow:
     * **Enrichment**: Derivation of fiscal quarters and surrogate keys to ensure referential integrity.
 3.  **Load**: Persist the processed Star Schema back to CSV (ready for DB ingestion) and load into the Dashboard.
 
-### 🌟 Data Model (Star Schema)
+###  Data Model (Star Schema)
 * **Fact Table**: `fact_transactions` (Measures: *Units*, *TransactionCount*)
 * **Dimensions**:
     * `dim_time`: Hierarchical time tracking (Date → Quarter).
     * `dim_symbol`: Security details (Sector, Industry).
     * `dim_geography`: Regional aggregation (Country → Region).
 
-## 🚀 Getting Started
+##  Getting Started
 
 You can run this project locally or via Docker (Recommended for reproducibility).
 
-### Option A: 🐳 Run with Docker (Recommended)
+### Option A:  Run with Docker (Recommended)
 Ensure **Docker** and **Docker Compose** are installed.
 
 1.  **Build and Run the Container:**
@@ -42,7 +42,7 @@ Ensure **Docker** and **Docker Compose** are installed.
 2.  **Access the Dashboard:**
     Open your browser at `http://localhost:8501`.
 
-### Option B: 🐍 Run Locally
+### Option B:  Run Locally
 **Prerequisites:** Python 3.10+
 
 1.  **Clone the Repository:**
@@ -76,7 +76,7 @@ Ensure **Docker** and **Docker Compose** are installed.
     streamlit run app.py
     ```
 
-## 📂 Project Structure
+##  Project Structure
 
 ```text
 financial-transaction-warehouse/
