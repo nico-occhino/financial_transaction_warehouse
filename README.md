@@ -1,4 +1,4 @@
-# Financial Transaction Data Warehouse 📊
+# Financial Transaction ETL pipeline 📊
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
 ![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-red)
