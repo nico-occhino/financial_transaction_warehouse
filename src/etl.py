@@ -10,7 +10,7 @@ def etl_pipeline():
     print("EXTRACT")
     # Load source CSVs from data directory
     symbols = pd.read_csv(os.path.join(DATA_DIR, "symbols.csv"), sep=';')
-    account = pd.read_csv(os.path.join(DATA_DIR, "account-statement-1-1-2024-12-31-2024.csv"), sep=';')
+    account = pd.read_csv(os.path.join(DATA_DIR, "transactions_synthetic.csv"), sep=';')
     country = pd.read_csv(os.path.join(DATA_DIR, "country.csv"))
 
     # Standardize country names
